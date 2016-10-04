@@ -8,5 +8,6 @@ Cocos Studioは、現行バージョンのCocos Createrが開発されたので2
 [Next Page](Second)
 
 ![screen_shot01](img/screen_shot01.png)
+![screen_shot01](img/screen_shot01.png "screen_shot01")
 
 ![s](img/s.png)
