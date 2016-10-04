@@ -4,10 +4,5 @@ Cocos Studioは、現行バージョンのCocos Createrが開発されたので2
 
 このWikiでは、授業で利用する　Cocos Studio　の使い方を伝授します。  
 
-## 1.Cocos Studio の実行・設定
-[Next Page](Second)
+[1.Cocos Studio の実行・設定](first)
 
-![screen_shot01](img/screen_shot01.png)
-![screen_shot01](img/screen_shot01.png "screen_shot01")
-
-![s](img/s.png)
