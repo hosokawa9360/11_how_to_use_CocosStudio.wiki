@@ -4,10 +4,12 @@ Cocos Studioは、現行バージョンのCocos Createrが開発されたので2
 
 このWikiでは、授業で利用する　Cocos Studio　の使い方を伝授します。  
 
-[1.Cocos でのﾌﾟﾛｼﾞｪｸﾄ作成](first)
-[2.Cocos Studio での設定](second)
+[1.Cocos でのﾌﾟﾛｼﾞｪｸﾄ作成](01first)
+[2.Cocos Studio での設定](02second)
 
-[3.Androd上での実行](third)  
-[4.Androd APKの出力](fourth)  
+[3.Androd上での実行](03third)  
+[4.Androd APKの出力](04fourth)  
 
-[5.Web上での実行](fifth)  
+[5.Web上での実行](05fifth)  
+
+[6.Cocos2d-JS HTML Lite Version に　cocos Studio　組み込む](06sixth)  
